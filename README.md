@@ -111,6 +111,17 @@ string? cpfLimpo = "123.456.789-01".NoFormatting();     // "12345678901"
 string? cnpjLimpo = "12.345.678/0001-99".NoFormatting(); // "12345678000199"
 ```
 
+### `TrimOrNullExtension`
+Remove espaços em branco nas extremidades da string e retorna `null` caso o valor seja nulo, vazio ou composto apenas por espaços em branco.
+
+```csharp
+using Exkyn.Core.Extensions;
+
+string? texto = "  Exkyn Core  ".TrimOrNull(); // "Exkyn Core"
+string? vazio = "   ".TrimOrNull();            // null
+string? nulo = ((string?)null).TrimOrNull();   // null
+```
+
 ### `UpperFirstLetterExtension`
 Remove espaços excedentes nas extremidades e deixa a primeira letra do texto em maiúscula.
 
